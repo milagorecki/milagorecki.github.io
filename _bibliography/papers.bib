@@ -1,25 +1,42 @@
 ---
 ---
+
+@article{gorecki2026DoesReasoningMake,
+  title = {Does Reasoning Make Language Models Agree?},
+  author = {Gorecki, Mila and Hardt, Moritz},
+  year = {2026},
+  url = {https://arxiv.org/abs/2610.41691},
+  pdf = {https://arxiv.org/pdf/2610.41691},
+  abstract = {Language models face two opposing concerns: monoculture, in which models err in correlated ways, and multiplicity, in which equally accurate models make conflicting decisions. The rise of reasoning models has complicated this debate: On the one hand, reasoning may increase model agreement if models anchor on the same salient features or follow similar reasoning paths. On the other hand, stochastic reasoning traces may introduce additional branch points leading to more diverse predictions. We resolve this tension by distinguishing reasoning as an intervention from reasoning as an observed behavior. We compare agreement under controlled changes in reasoning effort with agreement across observed reasoning lengths, measuring both against the agreement expected from model accuracy. Across nine models from two developers and three classification tasks, enabling reasoning increases agreement between models evaluated on the same individuals. Yet the individuals who elicit longer reasoning traces receive less consistent predictions across models. Both patterns persist after accounting for differences in accuracy. Asking models to reason more thus promotes agreement, while observing them reason longer signals disagreement.},
+  selected = {true},
+  bibtex_show = {true},
+  note = {Preprint},
+  preview = {reasoning-treatment-behavior.png},
+  keywords = {selected, preprint},
+}
+
+
+
 @inproceedings{
-gorecki2025monoculture,
-title={Monoculture or Multiplicity: Which Is It?},
-author={Mila Gorecki and Moritz Hardt},
-booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
-year={2025},
-url={https://openreview.net/forum?id=DO5LtJc80w},
-abstract={Two narratives about machine learning ecosystems grew out of recent algorithmic fairness discourse. In one, dubbed \emph{monoculture}, algorithmic ecosystems tend toward homogeneity akin to a single model making all decisions. Individuals then face the risk of systematic exclusion with no recourse. In the other, \emph{model multiplicity}, many models solve the same task with similar accuracy, causing excessive variation in outcomes. Both narratives are compelling, yet, seemingly at odds: model multiplicity can’t exist in a strict monoculture. In this work, we conduct a comprehensive empirical evaluation to test both claims. We work from the premise that increasingly decision makers will use large language models for consequential prediction tasks. We therefore examine 50 language models, open source models ranging in size from 1B to 141B parameters and state-of-the-art commercial models, under 4 different prompt variations, and across 6 different prediction tasks. Evaluating both new and old quantitative measures of monoculture and multiplicity, we find the empirical landscape sits between the two extremes. Each narrative finds some empirical support, but neither is dominant. Systematic exclusion with no recourse is rare, but model similarity is real. Even when starting from a single model, prompt variation induces some diversity in predictions. Our results contribute critical empirical grounding to ongoing debates and point toward a middle ground between monoculture and multiplicity as the most realistic outcome.},
-selected={true},
-bibtex_show={true},
-preview = {mono-multi.png},
-pdf={https://openreview.net/pdf?id=DO5LtJc80w},
+	gorecki2025monoculture,
+	title={Monoculture or Multiplicity: Which Is It?},
+	author={Mila Gorecki and Moritz Hardt},
+	booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS)},
+	year={2025},
+	url={https://openreview.net/forum?id=DO5LtJc80w},
+	abstract={Two narratives about machine learning ecosystems grew out of recent algorithmic fairness discourse. In one, dubbed \emph{monoculture}, algorithmic ecosystems tend toward homogeneity akin to a single model making all decisions. Individuals then face the risk of systematic exclusion with no recourse. In the other, \emph{model multiplicity}, many models solve the same task with similar accuracy, causing excessive variation in outcomes. Both narratives are compelling, yet, seemingly at odds: model multiplicity can’t exist in a strict monoculture. In this work, we conduct a comprehensive empirical evaluation to test both claims. We work from the premise that increasingly decision makers will use large language models for consequential prediction tasks. We therefore examine 50 language models, open source models ranging in size from 1B to 141B parameters and state-of-the-art commercial models, under 4 different prompt variations, and across 6 different prediction tasks. Evaluating both new and old quantitative measures of monoculture and multiplicity, we find the empirical landscape sits between the two extremes. Each narrative finds some empirical support, but neither is dominant. Systematic exclusion with no recourse is rare, but model similarity is real. Even when starting from a single model, prompt variation induces some diversity in predictions. Our results contribute critical empirical grounding to ongoing debates and point toward a middle ground between monoculture and multiplicity as the most realistic outcome.},
+	selected={true},
+	bibtex_show={true},
+	preview = {mono-multi.png},
+	pdf={https://openreview.net/pdf?id=DO5LtJc80w},
+	keywords = {selected, conference},
 }
 
 @article{
 gorecki2024amortized,
 title={Amortized Bayesian Decision Making for simulation-based models},
 author={Mila Gorecki and Jakob H. Macke and Michael Deistler},
-journal={Transactions on Machine Learning Research},
-issn={2835-8856},
+journal={Transactions on Machine Learning Research (TMLR)},
 year={2024},
 url={https://openreview.net/forum?id=BQE4MTAfCE},
 note={}, 
@@ -28,4 +45,16 @@ selected={true},
 bibtex_show={true},
 preview = {amortized-bayesian-descision-making-fig2d.png},
 pdf={https://openreview.net/pdf?id=BQE4MTAfCE},
+keywords = {selected, journal},
+}
+
+
+@thesis{gorecki2019,
+	title = {Identifying {Sources} of {Unfairness} in {Bayesian Logistic Regression}},
+	author = {Gorecki, Mila},
+	date = {2019-06-06},
+	school = {University of Tübingen},
+	year         = {2019},
+	note         = {Bachelor's thesis},
+	keywords = {thesis},
 }

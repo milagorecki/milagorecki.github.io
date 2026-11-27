@@ -5,7 +5,8 @@ layout: default
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
-        {{ site.first_name }} {{ site.middle_name }}
+        {{ site.first_name }}
+        {{ site.middle_name }}
         {{ site.last_name }}
       {% else %}
         {{ site.title }}
@@ -42,34 +43,34 @@ layout: default
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-    <section class="about-section">
+      <section class="about-section">
         <h2>
           <!-- <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a> -->
           news
         </h2>
         {% include news.liquid limit=true %}
-    </section>
+      </section>
     {% endif %}
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
-     <section class="about-section">
+      <section class="about-section">
         <h2>
           <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
         </h2>
         {% include latest_posts.liquid %}
-    </section>
+      </section>
     {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-     <section class="about-section">
-      <h2>
-        <!-- <a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a> -->
-        publications
-      </h2>
-      {% include selected_papers.liquid %}
-    </section>
+      <section class="about-section">
+        <h2>
+          <!-- <a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a> -->
+          publications
+        </h2>
+        {% include selected_papers.liquid %}
+      </section>
     {% endif %}
 
     <!-- Social -->

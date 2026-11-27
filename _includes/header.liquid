@@ -4,6 +4,7 @@
     <div class="container">
       {% if page.permalink != '/' %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
+          <img src="{{ '/assets/img/logo.svg' | relative_url }}" alt="MG" height="30" style="margin-right: 6px; vertical-align: middle;">
           {% if site.title == 'blank' %}
             {% if site.first_name %}
               <span class="font-weight-bold">

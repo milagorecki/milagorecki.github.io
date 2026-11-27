@@ -4,16 +4,16 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Mila
-middle_name: 
+middle_name:
 last_name: Gorecki
 contact_note: "Always happy about interesting collaborations. Best reach out via email."
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Mila Gorecki — PhD student at the Max Planck Institute for Intelligent Systems, researching algorithmic decision making, fairness, and LLM prediction ecosystems.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-keywords: phd, academic-website, computer-science, machine-learning # add your own keywords or leave empty
+keywords: mila gorecki, algorithmic fairness, machine learning, large language models, monoculture, model multiplicity, reasoning models, model agreement, bayesian decision making, algorithmic decision making, feedback loops, ai and society, max planck # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: logo.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://milagorecki.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -29,7 +29,7 @@ back_to_top: true # set to false to disable the back to top button
 repo_theme_light: default # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_theme_dark: dark # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_trophies:
-  enabled: true
+  enabled: false
   theme_light: flat # https://github.com/ryo-ma/github-profile-trophy
   theme_dark: gitdimmed # https://github.com/ryo-ma/github-profile-trophy
 
@@ -175,6 +175,7 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
+  preserve_line_breaks: true # preserve line breaks in <pre> tags (BibTeX blocks etc.)
   exclude: ["robots.txt", "assets/js/search/*.js"]
 
 # -----------------------------------------------------------------------------
@@ -202,7 +203,7 @@ scholar:
   # Note: if you have latex math in your bibtex, the latex filter
   # preprocessing may conflict with MathJAX if the latter is enabled.
   # See https://github.com/alshedivat/al-folio/issues/357.
-  bibtex_filters: [latex, smallcaps, superscript]
+  bibtex_filters: [latexhtml, latex, smallcaps, superscript] # latexhtml converts \emph{} etc. to HTML before latex strips braces
 
   replace_strings: true
   join_strings: true
@@ -220,7 +221,7 @@ enable_publication_badges:
   altmetric: true # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
   dimensions: true # Dimensions badge (Customization options: https://badge.dimensions.ai/)
   google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
-  inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
+  inspirehep: false # Inspire HEP badge — only for physics papers (https://help.inspirehep.net/knowledge-base/citation-metrics/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:

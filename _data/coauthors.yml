@@ -1,11 +1,14 @@
-# "hardt":
-#   - firstname: ["Moritz", "M.", "Moritz Hardt"]
-#     url: https://mrtz.org
+# Coauthor links — used by Jekyll Scholar to auto-link author names in publications.
+# Format: last_name (lowercase) -> list of firstname variants + URL.
 
-# "deistler":
-#   - firstname: ["Michael", "M.", "Michael Deistler"]
-#     url: https://michaeldeistler.github.io
+"hardt":
+  - firstname: ["Moritz", "M.", "Moritz Hardt"]
+    url: https://mrtz.org
 
-# "macke":
-#   - firstname: ["Jakob", "J.", "Jakob H.", "Jakob H. Macke"]
-#     url: https://www.mackelab.org/people/
+"deistler":
+  - firstname: ["Michael", "M.", "Michael Deistler"]
+    url: https://michaeldeistler.github.io
+
+"macke":
+  - firstname: ["Jakob", "J.", "Jakob H.", "Jakob H. Macke"]
+    url: https://www.mackelab.org/people/

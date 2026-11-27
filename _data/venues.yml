@@ -1,9 +1,18 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Publication venue abbreviation badges — used by bib.liquid when entries have an `abbr` field.
+# Format: "ABBR": { url: ..., color: ... }
 
-"PhysRev":
-  url: https://journals.aps.org/
+"NeurIPS":
+  url: https://neurips.cc/
+  color: "#7B2D8E"
 
-"Vision":
-  color: "#009f36"
+"TMLR":
+  url: https://jmlr.org/tmlr/
+  color: "#2D5F8E"
+
+"ICML":
+  url: https://icml.cc/
+  color: "#8E2D2D"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#B31B1B"
